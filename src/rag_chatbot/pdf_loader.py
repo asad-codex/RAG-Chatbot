@@ -13,7 +13,7 @@ def extract_pages(file_path):
         content = docs[i].page_content
            
         pages.append({
-            "Page_number": page_no,
+            "page_number": page_no,
             "text":content
         })
     return pages
