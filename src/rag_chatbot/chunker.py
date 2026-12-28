@@ -17,9 +17,3 @@ def text_splitter(pages):
                 }
             )
     return all_chunks    
-
-
-pages = extract_pages('technova-employee-handbook.pdf')
-chunk = text_splitter(pages)
-print("Total Chunk: ",len(chunk))
-print(chunk[13])   

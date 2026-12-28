@@ -17,7 +17,3 @@ def extract_pages(file_path):
             "text":content
         })
     return pages
-
-pages = extract_pages('technova-employee-handbook.pdf')
-print("Total Pages: ",len(pages))
-print("Content:",pages[0]['text'])

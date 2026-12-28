@@ -8,13 +8,3 @@ def embedder(texts):
     embeddings = model.embed_documents(texts)
     return embeddings
 
-pages = extract_pages('technova-employee-handbook.pdf')
-chunk = text_splitter(pages)
-
-tests = []
-for c in chunk:
-    tests.append(c['text'])
-
-embed = embedder(tests)
-print(len(embed))
-print(len(embed[0]))
