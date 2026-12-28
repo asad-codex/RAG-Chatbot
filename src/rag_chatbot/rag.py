@@ -26,7 +26,3 @@ def ask_question(question):
 
     response = llm.invoke(prompt)
     return response.content, results    
-
-answer, results = ask_question("what is my name")
-print(answer)
-print("Source page:", results[0].metadata['page_number'])
